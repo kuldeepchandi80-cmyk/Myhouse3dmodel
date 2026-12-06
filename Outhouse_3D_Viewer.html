@@ -163,6 +163,39 @@
     .plan-image { margin: 0; overflow: hidden; border: 1px solid #e1e4dd; border-radius: 10px; background: #e8ebe5; }
     .plan-image img { display: block; width: 100%; height: auto; }
 
+    .architecture {
+      width: min(100%, 1500px);
+      margin: 24px auto 0;
+      padding: clamp(18px, 3vw, 36px);
+      border: 1px solid #d8ddd5;
+      border-radius: 16px;
+      background: #fafbf8;
+      box-shadow: 0 14px 40px rgba(40, 50, 40, .07);
+    }
+
+    .architecture-intro { max-width: 760px; margin-bottom: 24px; }
+    .eyebrow { margin: 0 0 8px; color: #5a765f; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .architecture h2 { margin: 0; font-size: clamp(21px, 3vw, 28px); letter-spacing: -.035em; }
+    .architecture-intro > p:last-child { margin: 9px 0 0; color: #6f786f; font-size: 14px; line-height: 1.7; }
+    .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 26px; }
+    .fact { padding: 16px; border: 1px solid #e2e6df; border-radius: 11px; background: #fff; }
+    .fact strong { display: block; font-size: 20px; letter-spacing: -.025em; }
+    .fact span { display: block; margin-top: 5px; color: #788078; font-size: 12px; line-height: 1.5; }
+    .architecture h3 { margin: 0 0 12px; font-size: 16px; letter-spacing: -.015em; }
+    .directions { margin-bottom: 26px; }
+    .direction-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0; }
+    .direction-list div { padding: 12px 14px; border-left: 3px solid #9aaf98; border-radius: 0 8px 8px 0; background: #f0f3ed; }
+    .direction-list dt { font-size: 13px; font-weight: 650; }
+    .direction-list dd { margin: 4px 0 0; color: #788078; font-size: 12px; }
+    .floor-guides { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .floor-guide { padding: 17px; border: 1px solid #e2e6df; border-radius: 11px; background: #fff; }
+    .floor-guide h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .floor-guide h3 span { color: #879087; font-size: 11px; font-weight: 500; }
+    .floor-guide p, .floor-guide li { color: #687268; font-size: 13px; line-height: 1.65; }
+    .floor-guide p { margin: 0; }
+    .floor-guide ul { margin: 9px 0 0; padding-left: 18px; }
+    .design-caveat { margin: 18px 0 0; padding: 15px 17px; border-left: 3px solid #c18b59; border-radius: 0 9px 9px 0; background: #f7f1e9; color: #6f6253; font-size: 12px; line-height: 1.7; }
+
     .note {
       width: min(100%, 1500px);
       margin: 16px auto 0;
@@ -182,6 +215,9 @@
       .plan-sheet { margin-top: 16px; border-radius: 12px; }
       .plan-heading { align-items: center; }
       .plan-heading h2 { font-size: 16px; }
+      .architecture { margin-top: 16px; border-radius: 12px; }
+      .facts, .floor-guides { grid-template-columns: 1fr; }
+      .direction-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .badge { top: 12px; left: 12px; }
       .controls-hint { right: 10px; bottom: 10px; left: 10px; }
       .controls-hint span { font-size: 11px; }
@@ -237,6 +273,66 @@
           loading="lazy"
         >
       </figure>
+    </section>
+    <section class="architecture" aria-labelledby="architecture-title">
+    <header class="architecture-intro">
+      <p class="eyebrow">Architectural notes</p>
+      <h2 id="architecture-title">How the floor plan works</h2>
+      <p>
+        The three drawings use the same site orientation and the same uninterrupted building footprint.
+        External circulation is placed beyond the footprint, so it does not take away from the 14-foot building width.
+      </p>
+    </header>
+
+    <div class="facts" aria-label="Key dimensions">
+      <div class="fact"><strong>14′ × 19′</strong><span>Gross building footprint at each level</span></div>
+      <div class="fact"><strong>266 sq ft</strong><span>Gross area per 14′ × 19′ floor plate, before wall deductions</span></div>
+      <div class="fact"><strong>3′-6″ clear</strong><span>NW-side link/gallery shown outside the footprint on upper levels</span></div>
+    </div>
+
+    <section class="directions" aria-labelledby="direction-title">
+      <h3 id="direction-title">Reading the directions</h3>
+      <dl class="direction-list">
+        <div><dt>Top · NNE</dt><dd>021° bearing</dd></div>
+        <div><dt>Right · ESE</dt><dd>111° bearing</dd></div>
+        <div><dt>Bottom · SSW</dt><dd>201° bearing</dd></div>
+        <div><dt>Left · WNW</dt><dd>291° bearing</dd></div>
+      </dl>
+    </section>
+
+    <div class="floor-guides">
+      <article class="floor-guide">
+        <h3>Ground · open stilt <span>14′ × 19′</span></h3>
+        <p>Kept open for parking and circulation, with a car bay, two-wheeler spaces, clear area, and a structural column grid.</p>
+        <ul>
+          <li>NE-side external flight rises to the first floor.</li>
+          <li>Stair shown about 3′-2″ wide with a 12′-10″ plan run, outside the building outline.</li>
+        </ul>
+      </article>
+      <article class="floor-guide">
+        <h3>First · office + library <span>14′ × 19′</span></h3>
+        <p>The main workspace occupies the central and N/NE portion, with a glazed NNE-facing front and entry.</p>
+        <ul>
+          <li>Compact kitchen placed in the SE corner.</li>
+          <li>Washroom placed toward the WNW; a 3′-6″ clear NW-side link connects toward the main house.</li>
+        </ul>
+      </article>
+      <article class="floor-guide">
+        <h3>Second · servant quarter <span>14′ × 19′</span></h3>
+        <p>A compact bedroom and storage are arranged in the SW zone, with service spaces grouped away from the main sleeping area.</p>
+        <ul>
+          <li>Kitchen in the SE and washroom toward the WNW.</li>
+          <li>Access is via the main-house stair and NW link; no new external stair is shown to this level.</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="design-caveat">
+      Vastu intent: keep the main workspace toward N/NE, kitchens toward SE, the bedroom toward SW, and washrooms toward NW.
+      The requested NE external stair is retained as a design compromise, not represented as strict Vastu compliance.
+      Bearings and dimensions are concept assumptions based on the supplied sketch; verify the site orientation, clear internal sizes,
+      stair/landing geometry, structure, fire egress, and local regulations with a qualified local architect/engineer before construction.
+    </p>
     </section>
     <p class="note">
       Concept visualization only. The NE external stair is outside the 14′ × 19′ footprint; access to the second floor is from the main house.
