@@ -35,7 +35,11 @@ jobs:
           mkdir -p public
           cp Outhouse_3D_Viewer.html public/index.html
           cp Outhouse_Architectural_Model.glb public/
+          cp Outhouse_3D_Concept.png public/
           cp Outhouse_Floor_Plans.png public/
+          cp Outhouse_Front_Elevation.png public/
+          cp Outhouse_Back_Elevation.png public/
+          cp Outhouse_Left_Elevation.png public/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
