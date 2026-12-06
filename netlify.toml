@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p public && cp Outhouse_3D_Viewer.html public/index.html && cp Outhouse_Architectural_Model.glb Outhouse_3D_Concept.png Outhouse_Floor_Plans.png Outhouse_Front_Elevation.png Outhouse_Back_Elevation.png Outhouse_Left_Elevation.png public/"
+  publish = "public"
